@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+results/
+figures/
+tests/fake/
+.DS_Store
